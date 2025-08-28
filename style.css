@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+  }
+  body{
+    background-color: #B5F7F7;
+  }
+header{
+    background-color: #0F141A;
+    padding-bottom: 15px;
+    display: flex;
+    width: 100vw;
+    align-self: auto;
+}
+#menu{
+    margin-left: 1.5%;
+    margin-top: 25px;
+    width: 51px;
+    height: 45px;
+}
+.logo{
+    position: relative;
+    top: 10px;
+    right: 5vw;
+    width: 59px;
+    height: 64px;
+    display: flex;
+    color: ghostwhite;
+    margin: auto;
+    font-size: 5rem;
+    font-weight: bold;
+    -webkit-text-stroke: #042656 2px;
+}
+#kz{
+    width: 90%;
+    height: 90%;
+}
+.logo > p{
+    position: relative;
+    bottom: 17px ;
+}
+#icone > a{
+  position: relative;  
+  top: 15px;
+    margin-right: 25px;
+}
+
+#pesquisa {
+    background: white;
+  }
+menu{
+  position: fixed;
+  top: 0;
+  height: 100vh;
+  background-color: #0F141A;
+  width: 220px;
+  margin-left: -220px;
+  transition: 0.5s;
+  z-index: 2;
+}
+menu > div{
+  margin-top: 150px;
+  margin-left: 20px;
+}
+#menutxt{
+  margin-left: -40px;
+}
+.btn{
+  color: whitesmoke;
+  font-size: 2em;
+  line-height: 60px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover{
+  color: yellow;
+}
+
+#text{
+  color: whitesmoke;
+  line-height: 120px;
+  margin-left: 20px;
+  font-size: 2em;
+  text-decoration: underline;
+}
+
+#aparecer {
+  position: absolute;
+  left: 15px;
+  top: 17px;
+  width: 60px;
+  height: 60px;
+  opacity: 0%;
+}
+
+
+#aparecer:checked + menu{
+  margin-left: 0px;
+}
+#X{
+  position: absolute;
+  top: 25px;
+  left: 180px;
+  color: white;
+  font-size: xx-large;
+  transition: 0.3s;
+}
+#voltar{
+  width: 25px;
+  height: 25px;
+  opacity: 0%;
+  position: relative;
+  bottom: 26px;
+  right: 4px;
+}
+#X:hover{
+  color: orange;
+}
+
+@media (max-width: 500px) {
+.logo{
+    right: 75px;
+}
+menu > div{
+  margin-top: 50px;
+}
+}
+@media (min-width: 501px) and (max-width: 1200px) {
+  menu > div{
+  margin-top: 50px;
+}
+}
